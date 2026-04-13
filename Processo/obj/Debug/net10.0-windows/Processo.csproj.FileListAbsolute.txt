@@ -1,0 +1,17 @@
+C:\Users\Acer\source\repos\Processo\Processo\bin\Debug\net10.0-windows\Processo.exe
+C:\Users\Acer\source\repos\Processo\Processo\bin\Debug\net10.0-windows\Processo.deps.json
+C:\Users\Acer\source\repos\Processo\Processo\bin\Debug\net10.0-windows\Processo.runtimeconfig.json
+C:\Users\Acer\source\repos\Processo\Processo\bin\Debug\net10.0-windows\Processo.dll
+C:\Users\Acer\source\repos\Processo\Processo\bin\Debug\net10.0-windows\Processo.pdb
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.Form1.resources
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.csproj.GenerateResource.cache
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.AssemblyInfo.cs
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.dll
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\refint\Processo.dll
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.pdb
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.genruntimeconfig.cache
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\ref\Processo.dll
+C:\Users\Acer\source\repos\Processo\Processo\obj\Debug\net10.0-windows\Processo.Properties.Resources.resources
